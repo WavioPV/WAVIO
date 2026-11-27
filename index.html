@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wavio Yachts PV – Private yachts in Puerto Vallarta</title>
+<meta name="description" content="Private yacht experiences in Puerto Vallarta from Marina Vallarta. Snorkel, paddle, sunsets and celebrations on board. Yates privados en Puerto Vallarta.">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,500;1,600&family=Jost:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap">
+<style>
+:root{--navy:#0B2545;--deep:#13315C;--ink:#0B2545;--aqua:#6FD3F2;--blue:#2BA4E8;--gold:#F2B25C;--sand:#F4EEE4;--paper:#FBF8F3;--muted:#56657A;--line:#E2D9CB;--on:#C9D6E3;
+--serif:'Lora',Georgia,serif;--caps:'Jost','Poppins',sans-serif;--sans:'Poppins','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+[id]{scroll-margin-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+html[data-lang="en"] .es,html[data-lang="es"] .en{display:none!important}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.kick{font-family:var(--caps);font-weight:600;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue)}
+.dark .kick{color:var(--aqua)}
+h1,h2,h3{font-family:var(--serif);font-style:italic;font-weight:500;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(36px,4.6vw,58px);line-height:1.05}
+p{margin:0;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-family:var(--sans);font-weight:500;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,background .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-aqua{background:var(--aqua);color:var(--navy)}
+.btn-line{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wa-ico{width:20px;height:20px}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s ease,box-shadow .3s ease}
+.hdr.solid{background:rgba(11,37,69,.96);box-shadow:0 10px 30px -20px rgba(0,0,0,.6);backdrop-filter:blur(8px)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.brand img{height:46px;width:auto}
+.nav{display:flex;align-items:center;gap:30px;color:#fff;font-size:14px}
+.nav a.l{text-decoration:none;opacity:.85}.nav a.l:hover{opacity:1}
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:600 12px/1 var(--caps);letter-spacing:.14em;padding:0 12px;min-height:34px;cursor:pointer;opacity:.75}
+.lang button[aria-pressed="true"]{background:var(--aqua);color:var(--navy);opacity:1}
+.menu{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:12px;width:46px;height:46px}
+@media(max-width:900px){.menu{display:inline-flex;align-items:center;justify-content:center}
+.nav{position:absolute;top:80px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:20px;padding:24px;background:var(--navy);display:none}.nav.open{display:flex}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 55%;transform:scale(1.04);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.1) translateY(-1%)}}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,37,69,.88) 0%,rgba(11,37,69,.62) 38%,rgba(11,37,69,.12) 72%),linear-gradient(180deg,rgba(11,37,69,.55) 0%,rgba(11,37,69,0) 25%,rgba(11,37,69,0) 70%,rgba(11,37,69,.6) 100%)}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(11,37,69,.7) 0%,rgba(11,37,69,.55) 45%,rgba(11,37,69,.85) 100%)}}
+.hero::before{z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-bottom:150px;padding-top:140px;width:100%}
+.hero h1{font-size:clamp(44px,6.4vw,90px);line-height:1;margin-top:18px;max-width:12ch;text-shadow:0 2px 30px rgba(11,37,69,.35)}
+.hero .lead{margin-top:22px;font-size:clamp(16px,1.6vw,19px);font-weight:300;max-width:540px;color:#E6EEF6}
+.hero .cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px}
+.wave-cut{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:auto;z-index:3}
+
+/* booking */
+.book{position:relative;z-index:5;margin-top:-70px}
+.book form{background:#fff;border-radius:24px;padding:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:14px;align-items:end;box-shadow:0 40px 80px -40px rgba(11,37,69,.45)}
+.book label{display:flex;flex-direction:column;gap:6px;font-family:var(--caps);font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.book input,.book select{height:52px;border:1px solid #D6DCE4;border-radius:14px;padding:0 14px;font:400 15px var(--sans);color:var(--ink);background:#fff;width:100%}
+.book .btn{border-radius:14px;width:100%}
+
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:28px;padding:64px 0 0}
+.trust div{display:flex;gap:16px;align-items:flex-start}
+.trust .i{flex:none;width:48px;height:48px;border-radius:50%;background:var(--sand);display:flex;align-items:center;justify-content:center}
+.trust b{display:block;font-weight:600;font-size:16px}
+.trust p>span{display:block;font-size:14px;color:var(--muted)}
+
+section{padding:120px 0 0}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:48px;max-width:720px}
+.head p{color:var(--muted);font-size:17px;font-weight:300}
+
+/* yachts */
+.yachts{display:grid;gap:40px}
+.yacht{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px -50px rgba(11,37,69,.5)}
+.yacht.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.yacht.rev .gal{order:2}
+@media(max-width:900px){.yacht,.yacht.rev{grid-template-columns:1fr}.yacht.rev .gal{order:0}}
+.gal{display:flex;flex-direction:column;background:var(--navy)}
+.gal .main{position:relative;aspect-ratio:4/3;overflow:hidden;cursor:zoom-in}
+.gal .main img{width:100%;height:100%;object-fit:cover;transition:opacity .35s ease}
+.thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:4px}
+.thumbs button{padding:0;border:0;background:none;cursor:pointer;aspect-ratio:1;overflow:hidden;opacity:.6;transition:opacity .2s}
+.thumbs button[aria-current="true"],.thumbs button:hover{opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.info{padding:44px 44px 40px;display:flex;flex-direction:column;gap:18px}
+.info h3{font-size:clamp(44px,4.4vw,64px);line-height:1}
+.spec{font-family:var(--caps);font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.info p{color:var(--muted);font-weight:300}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:7px 13px;border-radius:999px;background:var(--sand);color:var(--ink)}
+.promo{display:flex;gap:12px;align-items:center;background:#FFF5E3;border-radius:14px;padding:12px 16px;font-size:14px}
+.promo .sun{flex:none;width:22px;height:11px;border-radius:22px 22px 0 0;background:var(--gold)}
+.info .btn{align-self:flex-start;margin-top:6px}
+.note{margin-top:22px;text-align:center;font-size:14px;color:var(--muted)}
+
+/* experiences */
+.dark{background:var(--navy);color:#fff}
+.exp-sec{margin-top:120px;padding:0 0 120px;position:relative}
+.exp-sec .wavetop{display:block;width:100%;height:auto;background:var(--paper)}
+.exp-sec .head p{color:var(--on)}
+.exps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:20px}
+.exp{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;display:flex;align-items:flex-end}
+.exp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.exp:hover img{transform:scale(1.06)}
+.exp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,37,69,0) 40%,rgba(11,37,69,.92) 100%)}
+.exp div{position:relative;z-index:1;padding:24px}
+.exp h3{font-size:30px;line-height:1.05}
+.exp p{margin-top:8px;font-size:14px;color:var(--on);font-weight:300}
+
+/* gallery */
+.grid{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:10px}
+.grid button{padding:0;border:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:var(--sand)}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.grid button:hover img{transform:scale(1.05)}
+.g-tall{grid-row:span 2}.g-wide{grid-column:span 2}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));border-top:1.5px solid var(--navy)}
+.step{padding:30px 30px 0 0;display:flex;flex-direction:column;gap:10px}
+.step .n{font-family:var(--serif);font-style:italic;font-size:60px;line-height:1;color:var(--gold)}
+.step h3{font-size:28px}
+.step p{color:var(--muted);font-weight:300}
+
+/* faq */
+.faq{max-width:860px}
+details{border-top:1px solid var(--line);padding:22px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;font-weight:500;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 28px/1 var(--sans);color:var(--blue);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--muted);font-weight:300}
+
+/* final */
+.final{margin-top:130px;position:relative;text-align:center;padding:0 0 60px}
+.final .wavetop{display:block;width:100%;height:auto;background:var(--paper)}
+.final img.logo{width:min(360px,70%);margin:30px auto 0}
+.final h2{margin-top:26px}
+.final p{margin:16px auto 0;color:var(--on);max-width:520px;font-weight:300}
+.final .cta{margin-top:32px;display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.foot{margin-top:90px;padding-top:28px;border-top:1px solid #23446F;display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-between;align-items:center;font-size:13px;color:var(--on);text-align:left}
+.foot nav{display:flex;gap:22px;flex-wrap:wrap}
+.foot a{text-decoration:none}.foot a:hover{color:#fff}
+
+/* float + lightbox */
+.float{position:fixed;right:20px;bottom:20px;z-index:50;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 16px 30px -12px rgba(0,0,0,.45)}
+.float svg{width:30px;height:30px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(6,18,36,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}
+.lb img{max-width:min(1200px,100%);max-height:86vh;border-radius:12px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%;transform:translateY(-50%)}.lb .nx{right:20px;top:50%;transform:translateY(-50%)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.hero>img{animation:none}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Wavio Yachts PV"><img src="img/logo-h.svg" alt="Wavio PV"></a>
+  <button class="menu" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="nav" id="nav">
+   <a class="l" href="#yachts"><span class="en">Yachts</span><span class="es">Yates</span></a>
+   <a class="l" href="#experiences"><span class="en">Experiences</span><span class="es">Experiencias</span></a>
+   <a class="l" href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a>
+   <a class="l" href="#faq">FAQ</a>
+   <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
+   <a class="btn btn-gold" data-wa href="#"><span class="en">Book now</span><span class="es">Reservar</span></a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <img src="img/y062.jpg" alt="Private yacht on Banderas Bay, Puerto Vallarta">
+ <div class="wrap">
+  <span class="kick" style="color:var(--aqua)"><span class="en">Private yachts · Puerto Vallarta</span><span class="es">Yates privados · Puerto Vallarta</span></span>
+  <h1><span class="en">Your day at sea, just for your crew.</span><span class="es">Tu día en el mar, solo para tu grupo.</span></h1>
+  <p class="lead"><span class="en">Private yacht experiences from Marina Vallarta. Snorkel, paddle, sunsets and the bay all to yourselves.</span><span class="es">Experiencias privadas en yate desde Marina Vallarta. Snorkel, paddle, atardeceres y la bahía solo para ustedes.</span></p>
+  <div class="cta">
+   <a class="btn btn-gold" data-wa href="#"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="en">Book on WhatsApp</span><span class="es">Reserva por WhatsApp</span></a>
+   <a class="btn btn-line" href="#yachts"><span class="en">See the yachts</span><span class="es">Ver los yates</span></a>
+  </div>
+ </div>
+ <svg class="wave-cut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C120 30 240 30 360 70S600 110 720 70 960 30 1080 70 1320 110 1440 70V120H0Z" fill="#FBF8F3"/><path d="M0 92C120 52 240 52 360 92S600 132 720 92 960 52 1080 92 1320 132 1440 92" fill="none" stroke="#6FD3F2" stroke-width="3"/></svg>
+</div>
+
+<div class="wrap book">
+ <form id="bookForm" novalidate>
+  <label><span class="en">Date</span><span class="es">Fecha</span><input id="fDate" type="date"></label>
+  <label><span class="en">Guests</span><span class="es">Personas</span><input id="fGuests" type="number" min="1" max="16" inputmode="numeric" placeholder="8"></label>
+  <label><span class="en">Yacht</span><span class="es">Yate</span>
+   <select id="fYacht"><option value="">—</option><option value="Indigo (38 ft)">Indigo · 38 ft</option><option value="Destiny (39 ft)">Destiny · 39 ft</option><option value="?" data-help>Help me choose / Ayúdame a elegir</option></select></label>
+  <a class="btn btn-navy" id="fSend" href="#"><span class="en">Check availability</span><span class="es">Ver disponibilidad</span></a>
+ </form>
+ <div class="trust">
+  <div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2545" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5 5.5"/></svg></span><p><b><span class="en">Only your group</span><span class="es">Solo tu grupo</span></b><span><span class="en">The whole yacht is yours.</span><span class="es">El yate completo es para ustedes.</span></span></p></div>
+  <div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2545" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 2-1.5"/><circle cx="12" cy="9" r="4"/></svg></span><p><b><span class="en">Toys on board</span><span class="es">Juguetes a bordo</span></b><span><span class="en">Snorkel, paddle board &amp; kayak.</span><span class="es">Snorkel, paddle y kayak.</span></span></p></div>
+  <div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2545" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><p><b>Marina Vallarta</b><span><span class="en">Easy departures in PV.</span><span class="es">Salidas fáciles en PV.</span></span></p></div>
+  <div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2545" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span><p><b>English &amp; Español</b><span><span class="en">Fast replies on WhatsApp.</span><span class="es">Respuesta rápida por WhatsApp.</span></span></p></div>
+ </div>
+</div>
+
+<section id="yachts">
+ <div class="wrap">
+  <div class="head reveal"><span class="kick"><span class="en">The fleet</span><span class="es">La flota</span></span><h2><span class="en">Choose your yacht</span><span class="es">Elige tu yate</span></h2><p><span class="en">Two yachts, one promise: a private day on Banderas Bay planned around your group.</span><span class="es">Dos yates, una promesa: un día privado en la Bahía de Banderas pensado para tu grupo.</span></p></div>
+  <div class="yachts">
+   <article class="yacht reveal" data-name="Indigo">
+    <div class="gal">
+     <div class="main"><img src="img/y062.jpg" alt="Indigo yacht at sea"></div>
+     <div class="thumbs">
+      <button aria-current="true" data-src="img/y062.jpg"><img src="img/y062.jpg" alt=""></button>
+      <button data-src="img/y054.jpg"><img src="img/y054.jpg" alt=""></button>
+      <button data-src="img/y061.jpg"><img src="img/y061.jpg" alt=""></button>
+      <button data-src="img/y056.jpg"><img src="img/y056.jpg" alt=""></button>
+      <button data-src="img/y058.jpg"><img src="img/y058.jpg" alt=""></button>
+     </div>
+    </div>
+    <div class="info">
+     <span class="spec"><span class="en">38 ft · Up to 14 guests</span><span class="es">38 pies · Hasta 14 personas</span></span>
+     <h3>Indigo</h3>
+     <p><span class="en">Sporty, fun and made for the water. Perfect for snorkel days, swimming stops and groups of friends.</span><span class="es">Deportivo, divertido y hecho para el agua. Ideal para días de snorkel, nadar y grupos de amigos.</span></p>
+     <ul class="chips">
+      <li><span class="en">Snorkel gear</span><span class="es">Equipo de snorkel</span></li><li>Paddle board</li><li>Kayak</li><li><span class="en">Floating mat</span><span class="es">Tapete flotante</span></li><li><span class="en">Sea scooter</span><span class="es">Turbina de nado</span></li><li><span class="en">Fishing gear</span><span class="es">Equipo de pesca</span></li><li><span class="en">Bluetooth sound</span><span class="es">Sonido Bluetooth</span></li><li><span class="en">12 beers · 12 waters · ice</span><span class="es">12 cervezas · 12 aguas · hielo</span></li><li><span class="en">Life jackets</span><span class="es">Chalecos</span></li>
+     </ul>
+     <div class="promo"><span class="sun"></span><span><span class="en"><b>Mon–Thu:</b> 1 complimentary hour anchored at the beach.</span><span class="es"><b>Lun–Jue:</b> 1 hora de cortesía anclados en playa.</span></span></div>
+     <a class="btn btn-navy" data-wa="Indigo" href="#"><span class="en">Ask about Indigo</span><span class="es">Preguntar por Indigo</span></a>
+    </div>
+   </article>
+   <article class="yacht rev reveal" data-name="Destiny">
+    <div class="gal">
+     <div class="main"><img src="img/y074.jpg" alt="Destiny flybridge"></div>
+     <div class="thumbs">
+      <button aria-current="true" data-src="img/y074.jpg"><img src="img/y074.jpg" alt=""></button>
+      <button data-src="img/y077.jpg"><img src="img/y077.jpg" alt=""></button>
+      <button data-src="img/y069.jpg"><img src="img/y069.jpg" alt=""></button>
+      <button data-src="img/y072.jpg"><img src="img/y072.jpg" alt=""></button>
+      <button data-src="img/y063.jpg"><img src="img/y063.jpg" alt=""></button>
+     </div>
+    </div>
+    <div class="info">
+     <span class="spec"><span class="en">39 ft flybridge · Up to 16 guests</span><span class="es">Flybridge 39 pies · Hasta 16 personas</span></span>
+     <h3>Destiny</h3>
+     <p><span class="en">A classic Carver flybridge with a lounge salon, private cabin and the best views of the bay from the top deck.</span><span class="es">Un clásico Carver con flybridge, salón, recámara privada y las mejores vistas de la bahía desde la cubierta alta.</span></p>
+     <ul class="chips">
+      <li><span class="en">Captain &amp; crew</span><span class="es">Capitán y marinero</span></li><li><span class="en">Fuel included</span><span class="es">Combustible incluido</span></li><li>Wi-Fi &amp; TV</li><li><span class="en">Snorkel gear</span><span class="es">Equipo de snorkel</span></li><li>Paddle board</li><li>Kayak</li><li><span class="en">Floating mat</span><span class="es">Tapete flotante</span></li><li><span class="en">Sea scooter</span><span class="es">Turbina de nado</span></li><li><span class="en">Fishing gear</span><span class="es">Equipo de pesca</span></li><li><span class="en">Bluetooth sound</span><span class="es">Sonido Bluetooth</span></li><li><span class="en">Waters &amp; ice</span><span class="es">Aguas y hielo</span></li>
+     </ul>
+     <a class="btn btn-navy" data-wa="Destiny" href="#"><span class="en">Ask about Destiny</span><span class="es">Preguntar por Destiny</span></a>
+    </div>
+   </article>
+  </div>
+  <p class="note"><span class="en">4-hour minimum · Boarding tax included · Towels and crew tip not included</span><span class="es">Mínimo 4 horas · Incluye impuesto de abordaje · No incluye toallas ni propina</span></p>
+ </div>
+</section>
+
+<div class="dark exp-sec" id="experiences">
+ <svg class="wavetop" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C120 10 240 10 360 50S600 90 720 50 960 10 1080 50 1320 90 1440 50V100H0Z" fill="#0B2545"/></svg>
+ <div class="wrap" style="padding-top:60px">
+  <div class="head reveal"><span class="kick"><span class="en">Experiences</span><span class="es">Experiencias</span></span><h2><span class="en">Made for every plan</span><span class="es">Para cada plan</span></h2><p><span class="en">Tell us what you're celebrating and we'll shape the day around it.</span><span class="es">Cuéntanos qué celebran y armamos el día a su medida.</span></p></div>
+  <div class="exps">
+   <div class="exp reveal"><img src="img/y074.jpg" alt=""><div><h3><span class="en">Sunset sail</span><span class="es">Atardecer en el mar</span></h3><p><span class="en">Golden hour over Banderas Bay.</span><span class="es">La hora dorada en la bahía.</span></p></div></div>
+   <div class="exp reveal"><img src="img/y054.jpg" alt=""><div><h3><span class="en">Snorkel &amp; paddle</span><span class="es">Snorkel y paddle</span></h3><p><span class="en">Swim stops, kayak and clear water.</span><span class="es">Paradas para nadar, kayak y agua clara.</span></p></div></div>
+   <div class="exp reveal"><img src="img/y069.jpg" alt=""><div><h3><span class="en">Celebrations</span><span class="es">Celebraciones</span></h3><p><span class="en">Birthdays, bachelor &amp; bachelorette parties.</span><span class="es">Cumpleaños y despedidas de soltero/a.</span></p></div></div>
+   <div class="exp reveal"><img src="img/y077.jpg" alt=""><div><h3><span class="en">Beach &amp; fishing day</span><span class="es">Playa y pesca</span></h3><p><span class="en">Anchor, fish and relax with your people.</span><span class="es">Anclar, pescar y relajarse con tu gente.</span></p></div></div>
+  </div>
+ </div>
+</div>
+
+<section id="gallery">
+ <div class="wrap">
+  <div class="head reveal"><span class="kick"><span class="en">Gallery</span><span class="es">Galería</span></span><h2><span class="en">Life on board</span><span class="es">La vida a bordo</span></h2></div>
+  <div class="grid reveal" id="grid">
+   <button class="g-tall" data-src="img/y077.jpg"><img src="img/y077.jpg" alt="Aerial view of both yachts"></button>
+   <button class="g-wide" data-src="img/y072.jpg"><img src="img/y072.jpg" alt="Flybridge helm"></button>
+   <button data-src="img/y061.jpg"><img src="img/y061.jpg" alt="Sun pad"></button>
+   <button class="g-tall" data-src="img/y076.jpg"><img src="img/y076.jpg" alt="Swim platform"></button>
+   <button data-src="img/y056.jpg"><img src="img/y056.jpg" alt="Indigo cabin lounge"></button>
+   <button data-src="img/y063.jpg"><img src="img/y063.jpg" alt="Destiny cabin"></button>
+   <button data-src="img/y059.jpg"><img src="img/y059.jpg" alt="Indigo galley"></button>
+   <button class="g-wide" data-src="img/y055.jpg"><img src="img/y055.jpg" alt="Marina Vallarta"></button>
+  </div>
+ </div>
+</section>
+
+<section id="how">
+ <div class="wrap">
+  <div class="head reveal"><span class="kick"><span class="en">How it works</span><span class="es">Cómo funciona</span></span><h2><span class="en">Three steps to sail</span><span class="es">Tres pasos para zarpar</span></h2></div>
+  <div class="steps reveal">
+   <div class="step"><span class="n">01</span><h3><span class="en">Message us</span><span class="es">Escríbenos</span></h3><p><span class="en">Send your date and group size on WhatsApp.</span><span class="es">Mándanos tu fecha y número de personas por WhatsApp.</span></p></div>
+   <div class="step"><span class="n">02</span><h3><span class="en">Pick your yacht</span><span class="es">Elige tu yate</span></h3><p><span class="en">We help you choose and confirm availability and rates.</span><span class="es">Te ayudamos a elegir y confirmamos disponibilidad y tarifas.</span></p></div>
+   <div class="step"><span class="n">03</span><h3><span class="en">Set sail</span><span class="es">Zarpa</span></h3><p><span class="en">Meet us at Marina Vallarta and enjoy the bay.</span><span class="es">Te esperamos en Marina Vallarta para disfrutar la bahía.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap faq">
+  <div class="head reveal"><span class="kick">FAQ</span><h2><span class="en">Good to know</span><span class="es">Lo que debes saber</span></h2></div>
+  <details><summary><span class="en">Is the yacht private?</span><span class="es">¿El yate es privado?</span></summary><p><span class="en">Yes. The whole yacht is reserved for your group only.</span><span class="es">Sí. Todo el yate es solo para tu grupo.</span></p></details>
+  <details><summary><span class="en">How many people can come?</span><span class="es">¿Cuántas personas pueden ir?</span></summary><p><span class="en">Indigo hosts up to 14 guests and Destiny up to 16. Ask us about your group size.</span><span class="es">Indigo recibe hasta 14 personas y Destiny hasta 16. Pregúntanos por tu grupo.</span></p></details>
+  <details><summary><span class="en">How long is the trip?</span><span class="es">¿Cuánto dura?</span></summary><p><span class="en">Charters start at 4 hours. You can add more time if you want a longer day at sea.</span><span class="es">Los recorridos son de mínimo 4 horas y puedes agregar más tiempo.</span></p></details>
+  <details><summary><span class="en">What should we bring?</span><span class="es">¿Qué debemos llevar?</span></summary><p><span class="en">Towels, sunscreen and your good vibes. Everything else is on board.</span><span class="es">Toallas, bloqueador y buena vibra. Lo demás está a bordo.</span></p></details>
+  <details><summary><span class="en">Where do we depart from?</span><span class="es">¿De dónde salimos?</span></summary><p><span class="en">From Marina Vallarta, Puerto Vallarta. We'll share all the details on WhatsApp.</span><span class="es">De Marina Vallarta, Puerto Vallarta. Te compartimos todos los detalles por WhatsApp.</span></p></details>
+  <details><summary><span class="en">Do you speak English?</span><span class="es">¿Hablan español?</span></summary><p><span class="en">Yes, we help you in English and Spanish.</span><span class="es">Sí, te atendemos en inglés y español.</span></p></details>
+ </div>
+</section>
+</main>
+
+<footer class="final dark">
+ <svg class="wavetop" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><circle cx="540" cy="74" r="30" fill="#F2B25C"/><path d="M0 50C120 10 240 10 360 50S600 90 720 50 960 10 1080 50 1320 90 1440 50V100H0Z" fill="#0B2545"/></svg>
+ <div class="wrap">
+  <img class="logo" src="img/logo-full.svg" alt="Wavio PV">
+  <h2><span class="en">Ready to sail?</span><span class="es">¿Listo para zarpar?</span></h2>
+  <p><span class="en">Send us your date and group size. We reply fast, in English or Spanish.</span><span class="es">Mándanos tu fecha y número de personas. Respondemos rápido, en inglés o español.</span></p>
+  <div class="cta"><a class="btn btn-gold" data-wa href="#"><span class="en">Book on WhatsApp</span><span class="es">Reserva por WhatsApp</span></a><a class="btn btn-line" href="https://wa.me/522224237887">+52 222 423 7887</a></div>
+  <div class="foot">
+   <span>© 2026 Wavio Yachts · <span class="en">Private yachts in Puerto Vallarta</span><span class="es">Yates privados en Puerto Vallarta</span></span>
+   <nav><a href="https://www.instagram.com/wavio.yachts/">Instagram</a><a href="https://www.tiktok.com/@wavioyachts">TikTok</a><a href="https://wa.me/522224237887">WhatsApp</a></nav>
+  </div>
+ </div>
+</footer>
+
+<a class="float" data-wa href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><img alt=""><button class="nx" aria-label="Next">›</button></div>
+
+<script>
+var PHONE="522224237887";
+var lang="en";
+var MSG={en:"Hi Wavio! I'd like info about a private yacht in Puerto Vallarta.",es:"¡Hola Wavio! Quiero información de un yate privado en Puerto Vallarta."};
+function wa(t){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)}
+function links(){
+ document.querySelectorAll("[data-wa]").forEach(function(a){
+  var y=a.getAttribute("data-wa");
+  var t=y?(lang==="es"?"¡Hola Wavio! Quiero información del yate "+y+".":"Hi Wavio! I'd like info about "+y+"."):MSG[lang];
+  a.href=wa(t);a.target="_blank";a.rel="noopener";});
+ var d=document.getElementById("fDate").value,g=document.getElementById("fGuests").value,y=document.getElementById("fYacht").value;
+ var L=[MSG[lang]];
+ if(d)L.push((lang==="es"?"Fecha: ":"Date: ")+d);
+ if(g)L.push((lang==="es"?"Personas: ":"Guests: ")+g);
+ if(y)L.push((lang==="es"?"Yate: ":"Yacht: ")+(y==="?"?(lang==="es"?"ayúdenme a elegir":"help me choose"):y));
+ var s=document.getElementById("fSend");s.href=wa(L.join("\n"));s.target="_blank";s.rel="noopener";
+}
+function setLang(l){lang=l==="es"?"es":"en";document.documentElement.lang=lang;document.documentElement.setAttribute("data-lang",lang);
+ document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===lang?"true":"false")});
+ try{localStorage.setItem("wavio-lang",lang)}catch(e){} links();}
+document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.l)})});
+["fDate","fGuests","fYacht"].forEach(function(id){document.getElementById(id).addEventListener("input",links)});
+document.getElementById("bookForm").addEventListener("submit",function(e){e.preventDefault()});
+var saved=null;try{saved=localStorage.getItem("wavio-lang")}catch(e){}
+setLang(saved||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en"));
+
+var hdr=document.getElementById("hdr");function sc(){hdr.classList.toggle("solid",window.scrollY>40)}window.addEventListener("scroll",sc,{passive:true});sc();
+var mb=document.getElementById("menuBtn"),nav=document.getElementById("nav");
+mb.addEventListener("click",function(){var o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o?"true":"false");hdr.classList.add("solid")});
+nav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open")})});
+
+document.querySelectorAll(".yacht").forEach(function(y){
+ var main=y.querySelector(".main img");
+ y.querySelectorAll(".thumbs button").forEach(function(b){b.addEventListener("click",function(){
+  main.style.opacity=0;setTimeout(function(){main.src=b.dataset.src;main.style.opacity=1},180);
+  y.querySelectorAll(".thumbs button").forEach(function(x){x.removeAttribute("aria-current")});b.setAttribute("aria-current","true");});});
+ y.querySelector(".main").addEventListener("click",function(){openLB([].map.call(y.querySelectorAll(".thumbs button"),function(b){return b.dataset.src}),main.getAttribute("src"))});
+});
+var lb=document.getElementById("lb"),lbi=lb.querySelector("img"),list=[],idx=0;
+function openLB(arr,src){list=arr;idx=Math.max(0,arr.indexOf(src));lbi.src=list[idx];lb.classList.add("on")}
+function step(n){idx=(idx+n+list.length)%list.length;lbi.src=list[idx]}
+lb.querySelector(".x").onclick=function(){lb.classList.remove("on")};
+lb.querySelector(".pv").onclick=function(){step(-1)};lb.querySelector(".nx").onclick=function(){step(1)};
+lb.addEventListener("click",function(e){if(e.target===lb)lb.classList.remove("on")});
+document.addEventListener("keydown",function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+var gb=[].slice.call(document.querySelectorAll("#grid button"));
+gb.forEach(function(b){b.addEventListener("click",function(){openLB(gb.map(function(x){return x.dataset.src}),b.dataset.src)})});
+
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)})}else{document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in")})}
+</script>
+</body>
+</html>
