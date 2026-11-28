@@ -45,8 +45,34 @@ p{margin:0;text-wrap:pretty}
 .lang button{background:none;border:0;color:#fff;font:600 12px/1 var(--caps);letter-spacing:.14em;padding:0 12px;min-height:34px;cursor:pointer;opacity:.75}
 .lang button[aria-pressed="true"]{background:var(--aqua);color:var(--navy);opacity:1}
 .menu{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:12px;width:46px;height:46px}
+.hdr-right{display:none}
+.nav .m-only,.nav .m-wa,.lang .long{display:none}
+.wa-btn{background:#25D366;color:#fff;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}
 @media(max-width:900px){.menu{display:inline-flex;align-items:center;justify-content:center}
-.nav{position:absolute;top:80px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:20px;padding:24px;background:var(--navy);display:none}.nav.open{display:flex}}
+.hdr .wrap{height:72px}.brand img{height:40px}
+.hdr-right{display:flex;align-items:center;gap:10px}
+.hdr-wa{display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 15px;border-radius:999px;background:#25D366;color:#fff;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 8px 20px -8px rgba(37,211,102,.8)}
+.hdr-wa svg{width:20px;height:20px}
+.nav{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 26px;background:var(--navy);display:none;max-height:calc(100svh - 72px);overflow:auto;box-shadow:0 30px 40px -20px rgba(0,0,0,.6)}.nav.open{display:flex}
+.nav a.l{font-size:18px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);opacity:1}
+.nav .lang{margin-top:22px;border-color:rgba(255,255,255,.5)}
+.nav .lang button{flex:1;min-height:50px;font-size:14px;opacity:.9}
+.nav .m-only{display:block;margin-top:22px;font:600 12px/1 var(--caps);letter-spacing:.2em;text-transform:uppercase;color:var(--aqua)}
+.nav .btn{margin-top:12px;width:100%}
+.nav .m-only + .lang{margin-top:12px}
+.nav .m-wa{display:inline-flex;margin-top:22px}.nav .lang .long{display:inline}}
+@media(max-width:380px){.hdr-wa span{display:none}.hdr-wa{width:44px;padding:0;justify-content:center}}
+
+/* language tab (mobile) */
+.lang-float{display:none}
+@media(max-width:900px){.lang-float{display:flex;position:fixed;right:0;top:50%;z-index:45;align-items:center;gap:8px;background:var(--navy);color:var(--gold);border:1.5px solid rgba(242,178,92,.6);border-right:0;border-radius:16px 0 0 16px;padding:12px 14px 12px 14px;font:600 15px/1 var(--caps);letter-spacing:.12em;cursor:pointer;box-shadow:0 12px 26px -10px rgba(0,0,0,.55)}
+.lang-float svg{width:19px;height:19px;color:var(--aqua)}
+body.menu-open .lang-float{display:none}}
+
+/* back to top */
+.totop{position:fixed;right:27px;bottom:94px;z-index:50;width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;border:2px solid var(--aqua);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease;box-shadow:0 12px 24px -10px rgba(0,0,0,.5)}
+.totop.on{opacity:1;pointer-events:auto;transform:none}
+.totop svg{width:22px;height:22px}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy)}
@@ -102,6 +128,37 @@ section{padding:120px 0 0}
 .promo .sun{flex:none;width:22px;height:11px;border-radius:22px 22px 0 0;background:var(--gold)}
 .info .btn{align-self:flex-start;margin-top:6px}
 .note{margin-top:22px;text-align:center;font-size:14px;color:var(--muted)}
+
+/* price */
+.price{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;padding:20px 22px;border-radius:20px;background:linear-gradient(135deg,var(--navy) 0%,var(--deep) 100%);color:#fff;position:relative;overflow:hidden}
+.price::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(242,178,92,.35),rgba(242,178,92,0) 70%)}
+.price .lbl{display:block;font:600 11px/1 var(--caps);letter-spacing:.2em;text-transform:uppercase;color:var(--aqua)}
+.price .amt{display:block;margin-top:8px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(40px,4vw,50px);line-height:1;color:var(--gold)}
+.price .amt{white-space:nowrap}
+.price .amt small{white-space:nowrap;font:500 14px var(--sans);font-style:normal;color:var(--on);margin-left:4px}
+.price .pp{position:relative;z-index:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 14px;font-size:13px;line-height:1.35;color:var(--on)}
+.price .pp b{display:block;font-size:20px;font-weight:600;color:#fff}
+.price .ok{width:100%;display:flex;align-items:center;gap:8px;font-size:13px;color:#E6EEF6}
+.price .ok svg{flex:none;width:18px;height:18px;color:#25D366}
+
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
+.cc{display:flex;align-items:center;gap:16px;padding:20px;border-radius:20px;background:#fff;text-decoration:none;box-shadow:0 24px 50px -36px rgba(11,37,69,.55);border:1px solid var(--line);transition:transform .2s ease,box-shadow .2s ease}
+.cc:hover{transform:translateY(-3px);box-shadow:0 30px 60px -34px rgba(11,37,69,.6)}
+.cc .ic{flex:none;width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#fff}
+.cc .ic svg{width:28px;height:28px}
+.cc b{display:block;font-size:17px;font-weight:600}
+.cc span.t{display:block;font-size:14px;color:var(--muted)}
+.cc .go{margin-left:auto;color:var(--blue);font-size:22px}
+.cc.wa{grid-column:1/-1;background:#25D366;border-color:#25D366;color:#fff}
+.cc.wa .ic{background:rgba(255,255,255,.2)}
+.cc.wa span.t{color:#EFFFF4}.cc.wa .go{color:#fff}
+.ic.ig{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)}
+.ic.tt{background:#111}
+.ic.fb{background:#1877F2}
+.ic.pin{background:var(--blue)}
+.foot nav a{display:inline-flex;align-items:center;gap:6px}
+@media(max-width:600px){.info{padding:28px 22px 30px}.price{padding:18px}.price .pp{width:100%}.cc{padding:16px}}
 
 /* experiences */
 .dark{background:var(--navy);color:#fff}
@@ -171,15 +228,21 @@ details p{margin-top:12px;color:var(--muted);font-weight:300}
 <header class="hdr" id="hdr">
  <div class="wrap">
   <a class="brand" href="#top" aria-label="Wavio Yachts PV"><img src="img/logo-h.svg" alt="Wavio PV"></a>
-  <button class="menu" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav class="nav" id="nav">
-   <a class="l" href="#yachts"><span class="en">Yachts</span><span class="es">Yates</span></a>
+   <a class="l" href="#yachts"><span class="en">Yachts &amp; rates</span><span class="es">Yates y precios</span></a>
    <a class="l" href="#experiences"><span class="en">Experiences</span><span class="es">Experiencias</span></a>
    <a class="l" href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a>
    <a class="l" href="#faq">FAQ</a>
-   <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
+   <a class="l" href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
+   <span class="m-only"><span class="en">Language</span><span class="es">Idioma</span></span>
+   <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN<span class="long"> · English</span></button><button type="button" data-l="es" aria-pressed="false">ES<span class="long"> · Español</span></button></div>
+   <a class="btn wa-btn m-wa" data-wa href="#"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a>
    <a class="btn btn-gold" data-wa href="#"><span class="en">Book now</span><span class="es">Reservar</span></a>
   </nav>
+  <div class="hdr-right">
+   <a class="hdr-wa" data-wa href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+   <button class="menu" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
  </div>
 </header>
 
@@ -192,7 +255,7 @@ details p{margin-top:12px;color:var(--muted);font-weight:300}
   <p class="lead"><span class="en">Private yacht experiences from Marina Vallarta. Snorkel, paddle, sunsets and the bay all to yourselves.</span><span class="es">Experiencias privadas en yate desde Marina Vallarta. Snorkel, paddle, atardeceres y la bahía solo para ustedes.</span></p>
   <div class="cta">
    <a class="btn btn-gold" data-wa href="#"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="en">Book on WhatsApp</span><span class="es">Reserva por WhatsApp</span></a>
-   <a class="btn btn-line" href="#yachts"><span class="en">See the yachts</span><span class="es">Ver los yates</span></a>
+   <a class="btn btn-line" href="#yachts"><span class="en">See yachts &amp; rates</span><span class="es">Ver yates y precios</span></a>
   </div>
  </div>
  <svg class="wave-cut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C120 30 240 30 360 70S600 110 720 70 960 30 1080 70 1320 110 1440 70V120H0Z" fill="#FBF8F3"/><path d="M0 92C120 52 240 52 360 92S600 132 720 92 960 52 1080 92 1320 132 1440 92" fill="none" stroke="#6FD3F2" stroke-width="3"/></svg>
@@ -230,13 +293,14 @@ details p{margin-top:12px;color:var(--muted);font-weight:300}
      </div>
     </div>
     <div class="info">
-     <span class="spec"><span class="en">38 ft · Up to 14 guests</span><span class="es">38 pies · Hasta 14 personas</span></span>
+     <span class="spec"><span class="en">38 ft · 10 guests (up to 14)</span><span class="es">38 pies · 10 invitados (hasta 14)</span></span>
      <h3>Indigo</h3>
      <p><span class="en">Sporty, fun and made for the water. Perfect for snorkel days, swimming stops and groups of friends.</span><span class="es">Deportivo, divertido y hecho para el agua. Ideal para días de snorkel, nadar y grupos de amigos.</span></p>
      <ul class="chips">
-      <li><span class="en">Snorkel gear</span><span class="es">Equipo de snorkel</span></li><li>Paddle board</li><li>Kayak</li><li><span class="en">Floating mat</span><span class="es">Tapete flotante</span></li><li><span class="en">Sea scooter</span><span class="es">Turbina de nado</span></li><li><span class="en">Fishing gear</span><span class="es">Equipo de pesca</span></li><li><span class="en">Bluetooth sound</span><span class="es">Sonido Bluetooth</span></li><li><span class="en">12 beers · 12 waters · ice</span><span class="es">12 cervezas · 12 aguas · hielo</span></li><li><span class="en">Life jackets</span><span class="es">Chalecos</span></li>
+      <li><span class="en">Snorkel gear</span><span class="es">Equipo de snorkel</span></li><li>Paddle board</li><li>Kayak</li><li><span class="en">Floating mat</span><span class="es">Tapete flotante</span></li><li><span class="en">Sea scooter</span><span class="es">Turbina de nado</span></li><li><span class="en">Fishing gear</span><span class="es">Equipo de pesca</span></li><li><span class="en">Bluetooth sound</span><span class="es">Sonido Bluetooth</span></li><li><span class="en">12 beers · 12 waters · 15 kg ice</span><span class="es">12 cervezas · 12 aguas · 15 kg de hielo</span></li><li><span class="en">Life jackets</span><span class="es">Chalecos</span></li>
      </ul>
-     <div class="promo"><span class="sun"></span><span><span class="en"><b>Mon–Thu:</b> 1 complimentary hour anchored at the beach.</span><span class="es"><b>Lun–Jue:</b> 1 hora de cortesía anclados en playa.</span></span></div>
+     <div class="price"><div style="position:relative;z-index:1"><span class="lbl"><span class="en">Private yacht rate</span><span class="es">Tarifa del yate privado</span></span><span class="amt">$3,200 <small><span class="en">MXN / hour</span><span class="es">MXN / hora</span></small></span></div><div class="pp"><span class="en"><b>Only $1,280 MXN</b>per person · 4 h, group of 10</span><span class="es"><b>Solo $1,280 MXN</b>por persona · 4 h, grupo de 10</span></div><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none" opacity=".18"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span><span class="en">Boarding tax included · the whole yacht just for your group</span><span class="es">Impuesto de abordaje incluido · todo el yate solo para tu grupo</span></span></span></div>
+     <div class="promo"><span class="sun"></span><span><span class="en"><b>Mon–Thu promo:</b> 4 hours + 1 complimentary hour anchored at the beach.</span><span class="es"><b>Promo lunes a jueves:</b> 4 horas + 1 hora de cortesía anclados en playa.</span></span></div>
      <a class="btn btn-navy" data-wa="Indigo" href="#"><span class="en">Ask about Indigo</span><span class="es">Preguntar por Indigo</span></a>
     </div>
    </article>
@@ -252,17 +316,31 @@ details p{margin-top:12px;color:var(--muted);font-weight:300}
      </div>
     </div>
     <div class="info">
-     <span class="spec"><span class="en">39 ft flybridge · Up to 16 guests</span><span class="es">Flybridge 39 pies · Hasta 16 personas</span></span>
+     <span class="spec"><span class="en">39 ft flybridge · 10 guests (up to 16)</span><span class="es">Flybridge 39 pies · 10 invitados (hasta 16)</span></span>
      <h3>Destiny</h3>
      <p><span class="en">A classic Carver flybridge with a lounge salon, private cabin and the best views of the bay from the top deck.</span><span class="es">Un clásico Carver con flybridge, salón, recámara privada y las mejores vistas de la bahía desde la cubierta alta.</span></p>
      <ul class="chips">
-      <li><span class="en">Captain &amp; crew</span><span class="es">Capitán y marinero</span></li><li><span class="en">Fuel included</span><span class="es">Combustible incluido</span></li><li>Wi-Fi &amp; TV</li><li><span class="en">Snorkel gear</span><span class="es">Equipo de snorkel</span></li><li>Paddle board</li><li>Kayak</li><li><span class="en">Floating mat</span><span class="es">Tapete flotante</span></li><li><span class="en">Sea scooter</span><span class="es">Turbina de nado</span></li><li><span class="en">Fishing gear</span><span class="es">Equipo de pesca</span></li><li><span class="en">Bluetooth sound</span><span class="es">Sonido Bluetooth</span></li><li><span class="en">Waters &amp; ice</span><span class="es">Aguas y hielo</span></li>
+      <li><span class="en">Captain &amp; crew</span><span class="es">Capitán y marinero</span></li><li><span class="en">Fuel included</span><span class="es">Combustible incluido</span></li><li>Wi-Fi &amp; TV</li><li><span class="en">Snorkel gear</span><span class="es">Equipo de snorkel</span></li><li>Paddle board</li><li>Kayak</li><li><span class="en">Floating mat</span><span class="es">Tapete flotante</span></li><li><span class="en">Sea scooter</span><span class="es">Turbina de nado</span></li><li><span class="en">Fishing gear</span><span class="es">Equipo de pesca</span></li><li><span class="en">Bluetooth sound</span><span class="es">Sonido Bluetooth</span></li><li><span class="en">15 waters · 15 kg ice</span><span class="es">15 aguas · 15 kg de hielo</span></li>
      </ul>
+     <div class="price"><div style="position:relative;z-index:1"><span class="lbl"><span class="en">Private yacht rate</span><span class="es">Tarifa del yate privado</span></span><span class="amt">$3,500 <small><span class="en">MXN / hour</span><span class="es">MXN / hora</span></small></span></div><div class="pp"><span class="en"><b>Only $1,400 MXN</b>per person · 4 h, group of 10</span><span class="es"><b>Solo $1,400 MXN</b>por persona · 4 h, grupo de 10</span></div><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none" opacity=".18"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span><span class="en">Boarding tax included · the whole yacht just for your group</span><span class="es">Impuesto de abordaje incluido · todo el yate solo para tu grupo</span></span></span></div>
      <a class="btn btn-navy" data-wa="Destiny" href="#"><span class="en">Ask about Destiny</span><span class="es">Preguntar por Destiny</span></a>
     </div>
    </article>
   </div>
-  <p class="note"><span class="en">4-hour minimum · Boarding tax included · Towels and crew tip not included</span><span class="es">Mínimo 4 horas · Incluye impuesto de abordaje · No incluye toallas ni propina</span></p>
+  <p class="note"><span class="en">Rates in Mexican pesos (MXN). Tell us your plan on WhatsApp and we'll set up your day.</span><span class="es">Precios en pesos mexicanos (MXN). Cuéntanos tu plan por WhatsApp y armamos tu experiencia.</span></p>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="head reveal"><span class="kick"><span class="en">Contact</span><span class="es">Contacto</span></span><h2><span class="en">Talk to us, we reply fast</span><span class="es">Escríbenos, respondemos rápido</span></h2><p><span class="en">Ask for availability, prices or a custom plan. English &amp; Español.</span><span class="es">Pregunta por disponibilidad, precios o un plan a tu medida. Español e inglés.</span></p></div>
+  <div class="contact reveal">
+   <a class="cc wa" data-wa href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></span><span><b><span class="en">Book on WhatsApp</span><span class="es">Reserva por WhatsApp</span></b><span class="t">+52 222 423 7887</span></span><span class="go" aria-hidden="true">→</span></a>
+   <a class="cc" href="https://www.instagram.com/wavio.yachts/" target="_blank" rel="noopener"><span class="ic ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><b>Instagram</b><span class="t">@wavio.yachts</span></span><span class="go" aria-hidden="true">→</span></a>
+   <a class="cc" href="https://www.tiktok.com/@wavioyachts" target="_blank" rel="noopener"><span class="ic tt"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.1-2.8V9a6.3 6.3 0 1 0 5.4 6.2V8.6a7.7 7.7 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg></span><span><b>TikTok</b><span class="t">@wavioyachts</span></span><span class="go" aria-hidden="true">→</span></a>
+   <a class="cc" href="https://www.facebook.com/share/1THEj9T93X/" target="_blank" rel="noopener"><span class="ic fb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/></svg></span><span><b>Facebook</b><span class="t">Wavio Yachts</span></span><span class="go" aria-hidden="true">→</span></a>
+   <a class="cc" href="https://www.google.com/maps/search/?api=1&amp;query=Marina+Vallarta+Puerto+Vallarta" target="_blank" rel="noopener"><span class="ic pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span><b>Marina Vallarta</b><span class="t"><span class="en">Docks C-6 &amp; C-7</span><span class="es">Muelles C-6 y C-7</span></span></span><span class="go" aria-hidden="true">→</span></a>
+  </div>
  </div>
 </section>
 
@@ -311,9 +389,10 @@ details p{margin-top:12px;color:var(--muted);font-weight:300}
   <div class="head reveal"><span class="kick">FAQ</span><h2><span class="en">Good to know</span><span class="es">Lo que debes saber</span></h2></div>
   <details><summary><span class="en">Is the yacht private?</span><span class="es">¿El yate es privado?</span></summary><p><span class="en">Yes. The whole yacht is reserved for your group only.</span><span class="es">Sí. Todo el yate es solo para tu grupo.</span></p></details>
   <details><summary><span class="en">How many people can come?</span><span class="es">¿Cuántas personas pueden ir?</span></summary><p><span class="en">Indigo hosts up to 14 guests and Destiny up to 16. Ask us about your group size.</span><span class="es">Indigo recibe hasta 14 personas y Destiny hasta 16. Pregúntanos por tu grupo.</span></p></details>
-  <details><summary><span class="en">How long is the trip?</span><span class="es">¿Cuánto dura?</span></summary><p><span class="en">Charters start at 4 hours. You can add more time if you want a longer day at sea.</span><span class="es">Los recorridos son de mínimo 4 horas y puedes agregar más tiempo.</span></p></details>
+  <details><summary><span class="en">How much does it cost?</span><span class="es">¿Cuánto cuesta?</span></summary><p><span class="en">Indigo is $3,200 MXN per hour and Destiny $3,500 MXN per hour, boarding tax included. With a group of 10 for 4 hours that's only $1,280–$1,400 MXN per person.</span><span class="es">Indigo cuesta $3,200 MXN por hora y Destiny $3,500 MXN por hora, con impuesto de abordaje incluido. En grupo de 10 por 4 horas sale en solo $1,280–$1,400 MXN por persona.</span></p></details>
+  <details><summary><span class="en">How long is the trip?</span><span class="es">¿Cuánto dura?</span></summary><p><span class="en">Experiences are 4 hours, and you can add more time if you want a longer day at sea.</span><span class="es">Las experiencias son de 4 horas y pueden agregar más tiempo si quieren un día más largo en el mar.</span></p></details>
   <details><summary><span class="en">What should we bring?</span><span class="es">¿Qué debemos llevar?</span></summary><p><span class="en">Towels, sunscreen and your good vibes. Everything else is on board.</span><span class="es">Toallas, bloqueador y buena vibra. Lo demás está a bordo.</span></p></details>
-  <details><summary><span class="en">Where do we depart from?</span><span class="es">¿De dónde salimos?</span></summary><p><span class="en">From Marina Vallarta, Puerto Vallarta. We'll share all the details on WhatsApp.</span><span class="es">De Marina Vallarta, Puerto Vallarta. Te compartimos todos los detalles por WhatsApp.</span></p></details>
+  <details><summary><span class="en">Where do we depart from?</span><span class="es">¿De dónde salimos?</span></summary><p><span class="en">From Marina Vallarta, Puerto Vallarta (docks C-6 and C-7). We'll share all the details on WhatsApp.</span><span class="es">De Marina Vallarta, Puerto Vallarta (muelles C-6 y C-7). Te compartimos todos los detalles por WhatsApp.</span></p></details>
   <details><summary><span class="en">Do you speak English?</span><span class="es">¿Hablan español?</span></summary><p><span class="en">Yes, we help you in English and Spanish.</span><span class="es">Sí, te atendemos en inglés y español.</span></p></details>
  </div>
 </section>
@@ -328,11 +407,13 @@ details p{margin-top:12px;color:var(--muted);font-weight:300}
   <div class="cta"><a class="btn btn-gold" data-wa href="#"><span class="en">Book on WhatsApp</span><span class="es">Reserva por WhatsApp</span></a><a class="btn btn-line" href="https://wa.me/522224237887">+52 222 423 7887</a></div>
   <div class="foot">
    <span>© 2026 Wavio Yachts · <span class="en">Private yachts in Puerto Vallarta</span><span class="es">Yates privados en Puerto Vallarta</span></span>
-   <nav><a href="https://www.instagram.com/wavio.yachts/">Instagram</a><a href="https://www.tiktok.com/@wavioyachts">TikTok</a><a href="https://wa.me/522224237887">WhatsApp</a></nav>
+   <nav><a href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a><a href="https://www.instagram.com/wavio.yachts/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@wavioyachts" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/share/1THEj9T93X/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/522224237887" target="_blank" rel="noopener">WhatsApp</a></nav>
   </div>
  </div>
 </footer>
 
+<button type="button" class="lang-float" id="langFloat" aria-label="Cambiar idioma / Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.8 6 3.8 9.5s-1.2 6.9-3.8 9.5c-2.6-2.6-3.8-6-3.8-9.5S9.4 5.1 12 2.5z"/></svg><span class="en">ES</span><span class="es">EN</span></button>
+<button type="button" class="totop" id="toTop" aria-label="Volver arriba / Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <a class="float" data-wa href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><img alt=""><button class="nx" aria-label="Next">›</button></div>
@@ -363,10 +444,12 @@ document.getElementById("bookForm").addEventListener("submit",function(e){e.prev
 var saved=null;try{saved=localStorage.getItem("wavio-lang")}catch(e){}
 setLang(saved||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en"));
 
-var hdr=document.getElementById("hdr");function sc(){hdr.classList.toggle("solid",window.scrollY>40)}window.addEventListener("scroll",sc,{passive:true});sc();
+document.getElementById("langFloat").addEventListener("click",function(){setLang(lang==="es"?"en":"es")});
+var tt=document.getElementById("toTop");tt.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+var hdr=document.getElementById("hdr");function sc(){hdr.classList.toggle("solid",window.scrollY>40);tt.classList.toggle("on",window.scrollY>600)}window.addEventListener("scroll",sc,{passive:true});sc();
 var mb=document.getElementById("menuBtn"),nav=document.getElementById("nav");
-mb.addEventListener("click",function(){var o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o?"true":"false");hdr.classList.add("solid")});
-nav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open")})});
+mb.addEventListener("click",function(){var o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o?"true":"false");document.body.classList.toggle("menu-open",o);hdr.classList.add("solid")});
+nav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open");document.body.classList.remove("menu-open");mb.setAttribute("aria-expanded","false")})});
 
 document.querySelectorAll(".yacht").forEach(function(y){
  var main=y.querySelector(".main img");
